@@ -1,0 +1,347 @@
+/* Electric glass blue theme, sampled from the supplied reference image. */
+
+:root {
+  /* Deep electric blue: darker than the sampled bright core. */
+  --blue: #002fae;
+  --blue-bright: #0049c9;
+  --blue-electric: #0049c9;
+  --purple: #0049c9;
+
+  --glass: rgba(0, 18, 72, 0.72);
+  --glass-strong: rgba(0, 12, 52, 0.9);
+  --glass-border: rgba(0, 47, 174, 0.48);
+  --glass-border-bright: rgba(0, 73, 201, 0.72);
+
+  --shadow-blue: 0 18px 60px rgba(0, 47, 174, 0.42);
+  --shadow-deep: 0 28px 90px rgba(0, 6, 30, 0.72);
+}
+
+body {
+  background:
+    radial-gradient(circle at 12% 4%, rgba(0, 47, 174, 0.2), transparent 34%),
+    radial-gradient(circle at 88% 12%, rgba(0, 73, 201, 0.12), transparent 30%),
+    radial-gradient(circle at 50% 100%, rgba(0, 18, 72, 0.78), transparent 42%),
+    var(--black);
+}
+
+::selection {
+  background: rgba(0, 73, 201, 0.42);
+}
+
+/* Stronger, deeper blue glass surfaces without changing layout. */
+.glass-panel,
+.nav-shell,
+.btn--ghost,
+.icon-button,
+.menu-button,
+.glass-chip,
+.filter-bar,
+.stack-item,
+.contact-links__item,
+.timeline-item__card,
+.value-card,
+.journey-card,
+.skill-card {
+  background:
+    linear-gradient(145deg, rgba(0, 47, 174, 0.16), rgba(0, 18, 72, 0.12) 42%, transparent 68%),
+    var(--glass);
+  border-color: var(--glass-border);
+  box-shadow: var(--shadow-deep), inset 0 1px 0 rgba(90, 150, 220, 0.08), inset 0 0 34px rgba(0, 47, 174, 0.1);
+  backdrop-filter: blur(22px);
+  -webkit-backdrop-filter: blur(22px);
+}
+
+.glass-panel::after {
+  background: linear-gradient(115deg, transparent 32%, rgba(0, 73, 201, 0.12) 50%, transparent 68%);
+}
+
+.glass-panel:hover::after {
+  opacity: 1;
+}
+
+/* Atmosphere: deeper sampled electric-blue field. */
+.atmosphere__grid {
+  background-image:
+    linear-gradient(rgba(0, 47, 174, 0.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 47, 174, 0.07) 1px, transparent 1px);
+}
+
+.atmosphere__orb--one {
+  background: rgba(0, 47, 174, 0.5);
+}
+
+.atmosphere__orb--two {
+  background: rgba(0, 73, 201, 0.3);
+}
+
+.atmosphere__orb--three,
+.atmosphere__shape {
+  background: rgba(0, 47, 174, 0.38);
+  border-color: rgba(0, 73, 201, 0.24);
+}
+
+.atmosphere__beam {
+  background: linear-gradient(90deg, transparent, rgba(0, 73, 201, 0.12), transparent);
+}
+
+.atmosphere__dot {
+  background: rgba(90, 150, 220, 0.7);
+  box-shadow: 0 0 16px rgba(0, 73, 201, 0.9);
+}
+
+/* Typography and accents. */
+.eyebrow,
+.text-link,
+.status-pill {
+  color: var(--blue-electric);
+}
+
+.section-title span {
+  color: var(--blue-electric);
+  text-shadow: 0 0 46px rgba(0, 73, 201, 0.6);
+}
+
+.status-dot {
+  background: var(--blue-electric);
+  box-shadow: 0 0 0 4px rgba(0, 73, 201, 0.14), 0 0 20px rgba(0, 73, 201, 0.9);
+}
+
+.btn--glow {
+  background: linear-gradient(135deg, #002b9e, #0049c9);
+  border-color: rgba(90, 150, 220, 0.5);
+  box-shadow:
+    0 10px 36px rgba(0, 47, 174, 0.55),
+    0 0 24px rgba(0, 73, 201, 0.28),
+    inset 0 1px 0 rgba(255, 255, 255, 0.2);
+}
+
+.btn--glow:hover {
+  box-shadow:
+    0 14px 48px rgba(0, 73, 201, 0.58),
+    0 0 36px rgba(0, 73, 201, 0.34),
+    inset 0 1px 0 rgba(255, 255, 255, 0.28);
+}
+
+.brand__logo,
+.hero__holo,
+.home-split__contact-mark,
+.skills-cta__mark,
+.contact-panel__logo {
+  border-color: rgba(0, 47, 174, 0.6);
+  box-shadow: 0 0 28px rgba(0, 73, 201, 0.3);
+}
+
+/* Splash and footer follow the same deeper blue glass language. */
+.splash {
+  background:
+    radial-gradient(circle at 50% 44%, rgba(0, 47, 174, 0.3), transparent 44%),
+    radial-gradient(circle at 50% 100%, rgba(0, 73, 201, 0.14), transparent 42%),
+    #03050b;
+}
+
+.splash__grid {
+  background-image:
+    linear-gradient(rgba(0, 47, 174, 0.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 47, 174, 0.07) 1px, transparent 1px);
+}
+
+.site-footer {
+  background: linear-gradient(to bottom, rgba(0, 18, 72, 0.4), rgba(3, 5, 11, 0.92));
+  border-top-color: rgba(0, 47, 174, 0.3);
+}
+
+/* Rounded blue borders on every image. */
+img {
+  border-radius: 18px;
+}
+
+.brand__logo,
+.hero__holo img,
+.home-split__contact-mark img,
+.skills-cta__mark img,
+.contact-panel__logo img {
+  border-radius: 16px;
+  border: 1px solid rgba(0, 47, 174, 0.7);
+  box-shadow: 0 0 24px rgba(0, 73, 201, 0.28);
+}
+
+.splash__mascot,
+.hero__mascot,
+.about-intro__visual img,
+.timeline-aside__visual img,
+.contact-side__visual img {
+  border-radius: 50%;
+  border: 2px solid rgba(0, 73, 201, 0.65);
+  padding: 4px;
+  background: rgba(0, 18, 72, 0.5);
+  box-shadow: 0 0 0 6px rgba(0, 47, 174, 0.1), 0 0 44px rgba(0, 73, 201, 0.32);
+}
+
+.project-card__media,
+.project-card__media img {
+  border-radius: 18px 18px 0 0;
+}
+
+/* Hero: girl portrait beside "Hi, I'm Flourish". */
+.hero__ai-frame {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 560px;
+  padding: 10px;
+  border-radius: 28px;
+  background: linear-gradient(145deg, rgba(0, 73, 201, 0.3), rgba(0, 18, 72, 0.52));
+  border: 1px solid rgba(0, 73, 201, 0.62);
+  box-shadow:
+    0 28px 70px rgba(0, 8, 36, 0.68),
+    0 0 46px rgba(0, 73, 201, 0.32),
+    inset 0 1px 0 rgba(110, 175, 235, 0.16);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+
+.hero__ai-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 20px;
+  border: 1px solid rgba(0, 73, 201, 0.62);
+  box-shadow: 0 0 32px rgba(0, 73, 201, 0.26);
+}
+
+/* Non-mascot brand emblems on the inner pages. */
+.visual-emblem {
+  position: relative;
+  z-index: 1;
+  width: min(72%, 260px);
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: linear-gradient(145deg, rgba(0, 73, 201, 0.2), rgba(0, 18, 72, 0.48));
+  border: 1px solid rgba(0, 73, 201, 0.55);
+  box-shadow: 0 0 0 8px rgba(0, 47, 174, 0.08), 0 0 44px rgba(0, 73, 201, 0.28);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.visual-emblem img {
+  width: 62%;
+  max-width: none;
+  height: auto;
+}
+
+@media (max-width: 1100px) {
+  .hero__ai-frame { max-width: 500px; }
+}
+
+@media (max-width: 960px) {
+  .hero__ai-frame { max-width: 460px; }
+}
+
+@media (max-width: 640px) {
+  .hero__ai-frame {
+    max-width: 100%;
+    padding: 7px;
+    border-radius: 22px;
+  }
+
+  .hero__ai-image {
+    border-radius: 16px;
+  }
+
+  .hero__rings { inset: 2% 0; }
+
+  .visual-emblem { width: min(72%, 220px); }
+}
+
+@media (max-width: 480px) {
+  .hero__ai-frame { max-width: 100%; }
+
+  .hero__holo {
+    right: -2%;
+    bottom: 0;
+    width: 60px;
+    height: 60px;
+  }
+
+  .hero__holo img {
+    width: 42px;
+    height: 42px;
+  }
+}
+
+/* Performance: keep blur on large glass surfaces only. */
+.glass-panel {
+  backdrop-filter: blur(12px) saturate(135%);
+  -webkit-backdrop-filter: blur(12px) saturate(135%);
+}
+
+.nav-shell,
+.bottom-nav {
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.menu-button,
+.btn--ghost,
+.hero__float-tag,
+.hero__holo,
+.stack-item,
+.glass-chip,
+.hero__ai-frame,
+.visual-emblem {
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+/* Replace costly 90px blur with gradient glows. */
+.atmosphere__orb {
+  filter: none;
+  opacity: 0.7;
+  will-change: transform;
+}
+
+.atmosphere__orb--one {
+  background: radial-gradient(circle, rgba(0, 47, 174, 0.58), rgba(0, 47, 174, 0.16) 45%, transparent 72%);
+}
+
+.atmosphere__orb--two {
+  background: radial-gradient(circle, rgba(0, 73, 201, 0.46), rgba(0, 73, 201, 0.12) 45%, transparent 72%);
+}
+
+.atmosphere__orb--three {
+  background: radial-gradient(circle, rgba(0, 47, 174, 0.4), rgba(0, 47, 174, 0.1) 45%, transparent 72%);
+}
+
+.atmosphere__grid { animation: none; }
+.atmosphere__shape { will-change: auto; }
+
+/* Performance: decorative loops stay static; the scanner handles interaction motion. */
+@media (prefers-reduced-motion: no-preference) {
+  .atmosphere__orb,
+  .atmosphere__beam,
+  .atmosphere__dot,
+  .atmosphere__shape,
+  .hero__rings span,
+  .hero__holo,
+  .hero__scroll i,
+  .hero__visual-glow,
+  .about-intro__visual-glow,
+  .timeline-aside__glow,
+  .skills-cta__mark span,
+  .skills-marquee__track,
+  .status-dot,
+  .footer-status i,
+  [class*='__ring'] {
+    animation: none !important;
+    will-change: auto;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .glass-panel,
+  .glass-panel::after {
+    transition: none;
+  }
+}
